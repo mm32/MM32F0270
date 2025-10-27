@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<ProjectWorkspace xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="project_mpw.xsd">
+
+  <SchemaVersion>1.0</SchemaVersion>
+
+  <Header>### uVision Project, (C) Keil Software</Header>
+
+  <WorkspaceName>F:\MM32F0270\Samples\LibSamples\LibSamples_WorkSpace.uvmpw</WorkspaceName>
+
+  <project>
+    <PathAndName>.\ADC\ADC_DMA_TemperatureSensor\KEILPRJ\ADC_DMA_TemperatureSensor.uvprojx</PathAndName>
+    <NodeIsActive>1</NodeIsActive>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_DMA_VrefSensor\KEILPRJ\ADC_DMA_VrefSensor.uvprojx</PathAndName>
+    <NodeIsExpanded>1</NodeIsExpanded>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\BKP\BKP_Data\KEILPRJ\BKP_Data.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\BKP\BKP_Tamper\KEILPRJ\BKP_Tamper.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\COMP\COMP_CRV\KEILPRJ\COMP_CRV.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\COMP\COMP_Polling\KEILPRJ\COMP_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\CRC\CRC_BasicExample\KEILPRJ\CRC_BasicExample.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\DAC\DAC_BasicExample\KEILPRJ\DAC_BasicExample.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\DAC\DAC_NoiseWave\KEILPRJ\DAC_NoiseWave.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\DMA\DMA_SRAMtoSRAM\KEILPRJ\DMA_SRAMtoSRAM.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\DMA\DMA_SRAMtoSRAM_Half_Full\KEILPRJ\DMA_SRAMtoSRAM_Half_Full.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\EXTI\EXTI_Key\KEILPRJ\EXTI_Key.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FLASH\FLASH_Program\KEILPRJ\FLASH_Program.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FLASH\FLASH_SetReadProtect\KEILPRJ\FLASH_SetReadProtect.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FLASH\FLASH_SIM_EEPROM\KEILPRJ\FLASH_SIM_EEPROM.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\GPIO\GPIO_Key\KEILPRJ\GPIO_Key.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\GPIO\GPIO_Toggle\KEILPRJ\GPIO_Toggle.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_EEPROM_DMA_Master_Interrupt\KEILPRJ\I2C_EEPROM_DMA_Master_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_EEPROM_DMA_polling\KEILPRJ\I2C_EEPROM_DMA_polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_EEPROM_Master_Interrupt\KEILPRJ\I2C_EEPROM_Master_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_EEPROM_Polling\KEILPRJ\I2C_EEPROM_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\IWDG\IWDG_Reset\KEILPRJ\IWDG_Reset.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\LPTIM\LPTIM1_BasicExample\KEILPRJ\LPTIM1_BasicExample.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\LPTIM\LPTIM1_BasicInterrupt\KEILPRJ\LPTIM1_BasicInterrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\LPTIM\LPTIM1_PWM_LSI\KEILPRJ\LPTIM1_PWM_LSI.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\LPUART\LPUART_Polling\KEILPRJ\LPUART_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_PVD_Interruput\KEILPRJ\PWR_PVD_Interruput.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_PVD_Polling\KEILPRJ\PWR_PVD_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Sleep_WFI_Wakeup\KEILPRJ\PWR_Sleep_WFI_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Standby_IWDG_Wakeup\KEILPRJ\PWR_Standby_IWDG_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Stop_EXTI_GPIO_Wakeup\KEILPRJ\PWR_Stop_EXTI_GPIO_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Stop_RTC_Wakeup\KEILPRJ\PWR_Stop_RTC_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\RCC\RCC_MCO\KEILPRJ\RCC_MCO.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\RTC\RTC_HSE_DIV128\KEILPRJ\RTC_HSE_DIV128.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_FLASH_DMA_Polling\KEILPRJ\SPI_FLASH_DMA_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_FLASH_Interrupt\KEILPRJ\SPI_FLASH_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_FLASH_Polling\KEILPRJ\SPI_FLASH_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_FLASH_SoftNSS\KEILPRJ\SPI_FLASH_SoftNSS.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_GPIO_SIM_ExSpiFlash\KEILPRJ\SPI_GPIO_SIM_ExSpiFlash.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SYSTICK\SYSTICK_System1msDelay\KEILPRJ\SYSTICK_System1msDelay.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM\TIM1_6Steps\KEILPRJ\TIM1_6Steps.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM\TIM1_BasicExample\KEILPRJ\TIM1_BasicExample.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM\TIM1_CC1_Interrupt\KEILPRJ\TIM1_CC1_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM\TIM1_Dma_Ccr3\KEILPRJ\TIM1_Dma_Ccr3.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM\TIM1_DMA_UPData\KEILPRJ\TIM1_DMA_UPData.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM\TIM1_Interrupt\KEILPRJ\TIM1_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM\TIM1_Monopulse\KEILPRJ\TIM1_Monopulse.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM\TIM1_PWM_Shift\KEILPRJ\TIM1_PWM_Shift.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM\TIM2_BasicExample\KEILPRJ\TIM2_BasicExample.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM\TIM3_PWM_Output\KEILPRJ\TIM3_PWM_Output.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM\TIM_Sync_Prescaler\KEILPRJ\TIM_Sync_Prescaler.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\UART\UART_DMA_Interrupt\KEILPRJ\UART_DMA_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\UART\UART_idleframe_Interrupt\KEILPRJ\UART_idleframe_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\UART\UART_Interrupt\KEILPRJ\UART_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\UART\UART_Polling\KEILPRJ\UART_Polling.uvprojx</PathAndName>
+    <NodeIsExpanded>1</NodeIsExpanded>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\UART\UART_Print_DMA\KEILPRJ\UART_Print_DMA.uvprojx</PathAndName>
+    <NodeIsExpanded>1</NodeIsExpanded>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\UART\UART_Print_Polling\KEILPRJ\UART_Print_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\UART\UART_Tx_DMA_Interrupt_Rx_Interrupt\KEILPRJ\UART_Tx_DMA_Interrupt_Rx_Interrupt.uvprojx</PathAndName>
+    <NodeIsExpanded>1</NodeIsExpanded>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\WWDG\WWDG_Reset\KEILPRJ\WWDG_Reset.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+</ProjectWorkspace>
